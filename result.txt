@@ -1,0 +1,3 @@
+
+ file name: multiplier101.txt lines: 15822
+ file name: multiplier100.txt lines: 15822
